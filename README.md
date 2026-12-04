@@ -8,6 +8,8 @@
 
 * **Вопросы по утилите:** [тыкайте](https://github.com/sokol-nolegit/RegAc-Linux/pulls)
 
+---
+
 ## ⚠️ Важные правила перед использованием
 
 > \[!CAUTION\]
